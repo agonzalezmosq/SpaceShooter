@@ -1,0 +1,2121 @@
+fileFormatVersion: 2
+guid: fe1d3255f8fa72f42b5784ef0285b4ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6254919708762759229
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_0
+  - first:
+      213: -3490927362999290743
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_1
+  - first:
+      213: -6249692718098657909
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_2
+  - first:
+      213: -1198060957153904699
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_3
+  - first:
+      213: -5507150552394913050
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_4
+  - first:
+      213: 8022234483960802720
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_5
+  - first:
+      213: -5971242703778531597
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_6
+  - first:
+      213: -8132005722345238978
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_7
+  - first:
+      213: 3421898422674042407
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_8
+  - first:
+      213: 1834479915846473376
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_9
+  - first:
+      213: -5517971541885150694
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_10
+  - first:
+      213: -3730884979356096306
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_11
+  - first:
+      213: -6355217453083302045
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_12
+  - first:
+      213: 4573402570107382553
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_13
+  - first:
+      213: -4100051611443805330
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_14
+  - first:
+      213: 7622143971409678597
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_15
+  - first:
+      213: -6939203569938292148
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_16
+  - first:
+      213: -4580037580286123152
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_17
+  - first:
+      213: 1738310274951012389
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_18
+  - first:
+      213: 8789102008162116206
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_19
+  - first:
+      213: 6779084889469564489
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_20
+  - first:
+      213: 7318914999669915487
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_21
+  - first:
+      213: 5848856432316404554
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_22
+  - first:
+      213: 4751742145202145877
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_23
+  - first:
+      213: -3381832597349786246
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_24
+  - first:
+      213: -2138700843710052993
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_25
+  - first:
+      213: -4303937254599613355
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_26
+  - first:
+      213: 5367357555703847981
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_27
+  - first:
+      213: 3941552508272669107
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_28
+  - first:
+      213: 4800008239637089264
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_29
+  - first:
+      213: -5877817382410103796
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_30
+  - first:
+      213: 6504095072674632508
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_31
+  - first:
+      213: 2786341873793491818
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_32
+  - first:
+      213: -4579077471468392757
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_33
+  - first:
+      213: 6773561706179228109
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_34
+  - first:
+      213: -5270968494847554721
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_35
+  - first:
+      213: 7031765094050299926
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_36
+  - first:
+      213: -5290542938249054690
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_37
+  - first:
+      213: -2834896744871118091
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_38
+  - first:
+      213: -7878435088327746112
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_39
+  - first:
+      213: 1823904003303673002
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_40
+  - first:
+      213: -58014901781194350
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_41
+  - first:
+      213: -5154576439081458627
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_42
+  - first:
+      213: 1410784435140487253
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_43
+  - first:
+      213: 1896203913688087640
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_44
+  - first:
+      213: -6741987446560898588
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_45
+  - first:
+      213: -1296680017373946121
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_46
+  - first:
+      213: 3857879063350160038
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_47
+  - first:
+      213: -2718827003799055391
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_48
+  - first:
+      213: -3729430325323024403
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_49
+  - first:
+      213: 5972828391491906118
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_50
+  - first:
+      213: 333088423987137239
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_51
+  - first:
+      213: -7288151912893796358
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_52
+  - first:
+      213: 5720153585712560217
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_53
+  - first:
+      213: 5791589560080078246
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_54
+  - first:
+      213: 1199150378743053843
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_55
+  - first:
+      213: -6997054742604950433
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_56
+  - first:
+      213: -644264281823567072
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_57
+  - first:
+      213: -7440629382533942448
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_58
+  - first:
+      213: -927651090996246594
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_59
+  - first:
+      213: -2952836964355407726
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_60
+  - first:
+      213: 2049225767075758948
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_61
+  - first:
+      213: 6314652747580962319
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_62
+  - first:
+      213: -3010305947071290361
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_63
+  - first:
+      213: 2345496019715684789
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_64
+  - first:
+      213: 6856737658149841725
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_65
+  - first:
+      213: 8662091799069692697
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_66
+  - first:
+      213: 7237016979231673031
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_67
+  - first:
+      213: 8274355386170976856
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_68
+  - first:
+      213: -4047007443431981378
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_69
+  - first:
+      213: -732689493993242758
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_70
+  - first:
+      213: 887056458868421950
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_71
+  - first:
+      213: 5541845064766513446
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_72
+  - first:
+      213: 1946902801448817932
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_73
+  - first:
+      213: -3976599547742501878
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_74
+  - first:
+      213: -1360058709099014260
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_75
+  - first:
+      213: 7572565260961425710
+    second: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 870
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30e46bc550fdc650800000000000000
+      internalID: 6254919708762759229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 866
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9847cbf1f0cbd8fc0800000000000000
+      internalID: -3490927362999290743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 864
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d426ec591a449a0800000000000000
+      internalID: -6249692718098657909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_3
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 858
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7b39538e1af5fe0800000000000000
+      internalID: -1198060957153904699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 808
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaa7ef20cba293b0800000000000000
+      internalID: -5507150552394913050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_5
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 808
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad6f5172c3b45f60800000000000000
+      internalID: 8022234483960802720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 808
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f633add562e12da0800000000000000
+      internalID: -5971242703778531597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_7
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 808
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e0b2871ef452f80800000000000000
+      internalID: -8132005722345238978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 806
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ea4f44c760d7f20800000000000000
+      internalID: 3421898422674042407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_9
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 808
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a61e9393c1657910800000000000000
+      internalID: 1834479915846473376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_10
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 776
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a983d3e1a3c63b0800000000000000
+      internalID: -5517971541885150694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_11
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 775
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8a3abd0eb393cc0800000000000000
+      internalID: -3730884979356096306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_12
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 784
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3676b96d56bbdc7a0800000000000000
+      internalID: -6355217453083302045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 784
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91beb16186df77f30800000000000000
+      internalID: 4573402570107382553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 783
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63cf1b48c0b917c0800000000000000
+      internalID: -4100051611443805330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_15
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 782
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50152c2ee8b47c960800000000000000
+      internalID: 7622143971409678597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 783
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42a4bd5e1ff2bf90800000000000000
+      internalID: -6939203569938292148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_17
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 736
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0732b1936107070c0800000000000000
+      internalID: -4580037580286123152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_18
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 738
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520eddf2cf7bf1810800000000000000
+      internalID: 1738310274951012389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_19
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 739
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62ec23b5b929f970800000000000000
+      internalID: 8789102008162116206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_20
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 739
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9463d033ac5241e50800000000000000
+      internalID: 6779084889469564489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_21
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 739
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f7a983a62029560800000000000000
+      internalID: 7318914999669915487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_22
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 688
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a435a76cfef4b2150800000000000000
+      internalID: 5848856432316404554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_23
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 688
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ac6052e4491f140800000000000000
+      internalID: 4751742145202145877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_24
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 687
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d1121ab215111d0800000000000000
+      internalID: -3381832597349786246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_25
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 686
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7585d9f9eec152e0800000000000000
+      internalID: -2138700843710052993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_26
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 686
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5542504ced75544c0800000000000000
+      internalID: -4303937254599613355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_27
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 623
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c9c3a624fac7a40800000000000000
+      internalID: 5367357555703847981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_28
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 623
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1742f7f1533b630800000000000000
+      internalID: 3941552508272669107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_29
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 630
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb448aff0e0d9240800000000000000
+      internalID: 4800008239637089264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_30
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 624
+        width: 65
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0454d29b3ccd6ea0800000000000000
+      internalID: -5877817382410103796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_31
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 562
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33d3282200334a50800000000000000
+      internalID: 6504095072674632508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_32
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 557
+        width: 92
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63e14aeb231ba620800000000000000
+      internalID: 2786341873793491818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_33
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 584
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcee12afc49d370c0800000000000000
+      internalID: -4579077471468392757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_34
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 584
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc17001eb76800e50800000000000000
+      internalID: 6773561706179228109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_35
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 505
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b065aa412c9d6b0800000000000000
+      internalID: -5270968494847554721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_36
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 503
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6100cded819d59160800000000000000
+      internalID: 7031765094050299926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_37
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 502
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16b6b86a373496b0800000000000000
+      internalID: -5290542938249054690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_38
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 455
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fabb033e6c68a8d0800000000000000
+      internalID: -2834896744871118091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_39
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 460
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd5046670d2aa290800000000000000
+      internalID: -7878435088327746112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_40
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 464
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac045d070fcf4910800000000000000
+      internalID: 1823904003303673002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_41
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 459
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29917a311c3e13ff0800000000000000
+      internalID: -58014901781194350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_42
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 452
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34a3fce9044778b0800000000000000
+      internalID: -5154576439081458627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_43
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 381
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558e23718fc149310800000000000000
+      internalID: 1410784435140487253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_44
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 381
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c7519b96ba05a10800000000000000
+      internalID: 1896203913688087640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_45
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 381
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1489f4326af62a0800000000000000
+      internalID: -6741987446560898588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_46
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 425
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe1411f464410ee0800000000000000
+      internalID: -1296680017373946121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_47
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 420
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa27657190f98530800000000000000
+      internalID: 3857879063350160038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_48
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 412
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e351d8be39c44ad0800000000000000
+      internalID: -2718827003799055391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_49
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 376
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de73d84e0e66e3cc0800000000000000
+      internalID: -3729430325323024403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_50
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 388
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a2e33d6cfb3e250800000000000000
+      internalID: 5972828391491906118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_51
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 368
+        width: 12
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da4c86282e5f9400800000000000000
+      internalID: 333088423987137239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_52
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 296
+        width: 120
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affa1e213784bda90800000000000000
+      internalID: -7288151912893796358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_53
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 250
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958f2192161126f40800000000000000
+      internalID: 5720153585712560217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_54
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 248
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a51f6d050cdf5050800000000000000
+      internalID: 5791589560080078246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_55
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 247
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e31458aec34a010800000000000000
+      internalID: 1199150378743053843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_56
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 247
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54d11998c775ee90800000000000000
+      internalID: -6997054742604950433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_57
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 189
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0232f649c0d1f07f0800000000000000
+      internalID: -644264281823567072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_58
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 188
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053fabcaff29db890800000000000000
+      internalID: -7440629382533942448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_59
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 188
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb74aa56f325023f0800000000000000
+      internalID: -927651090996246594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_60
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 126
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29004fbfc6a6507d0800000000000000
+      internalID: -2952836964355407726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_61
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 125
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463c0275aff407c10800000000000000
+      internalID: 2049225767075758948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_62
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 124
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06f18ba73722a750800000000000000
+      internalID: 6314652747580962319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_63
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 64
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704e19fb0be3936d0800000000000000
+      internalID: -3010305947071290361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_64
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 70
+        width: 48
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9fe35f330ec8020800000000000000
+      internalID: 2345496019715684789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_65
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 37
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba0105296082f50800000000000000
+      internalID: 6856737658149841725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_66
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 37
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9139f57f89ee53870800000000000000
+      internalID: 8662091799069692697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_67
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 40
+        width: 39
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca0398699c0f6460800000000000000
+      internalID: 7237016979231673031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_68
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 26
+        width: 35
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aaf02626a64d270800000000000000
+      internalID: 8274355386170976856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_69
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 23
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebeffd21c2426d7c0800000000000000
+      internalID: -4047007443431981378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_70
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 26
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f3fd389c6f4d5f0800000000000000
+      internalID: -732689493993242758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_71
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 26
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35719646257f4c00800000000000000
+      internalID: 887056458868421950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_72
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 26
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621e8a579b698ec40800000000000000
+      internalID: 5541845064766513446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_73
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 9
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05d19468c9c40b10800000000000000
+      internalID: 1946902801448817932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_74
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 9
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0444deb7c740d8c0800000000000000
+      internalID: -3976599547742501878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_75
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 12
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c871a7a5fc9102de0800000000000000
+      internalID: -1360058709099014260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_76
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 12
+        width: 37
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29a112dbf7271960800000000000000
+      internalID: 7572565260961425710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_0: 6254919708762759229
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_1: -3490927362999290743
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_10: -5517971541885150694
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_11: -3730884979356096306
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_12: -6355217453083302045
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_13: 4573402570107382553
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_14: -4100051611443805330
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_15: 7622143971409678597
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_16: -6939203569938292148
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_17: -4580037580286123152
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_18: 1738310274951012389
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_19: 8789102008162116206
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_2: -6249692718098657909
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_20: 6779084889469564489
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_21: 7318914999669915487
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_22: 5848856432316404554
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_23: 4751742145202145877
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_24: -3381832597349786246
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_25: -2138700843710052993
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_26: -4303937254599613355
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_27: 5367357555703847981
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_28: 3941552508272669107
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_29: 4800008239637089264
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_3: -1198060957153904699
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_30: -5877817382410103796
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_31: 6504095072674632508
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_32: 2786341873793491818
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_33: -4579077471468392757
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_34: 6773561706179228109
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_35: -5270968494847554721
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_36: 7031765094050299926
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_37: -5290542938249054690
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_38: -2834896744871118091
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_39: -7878435088327746112
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_4: -5507150552394913050
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_40: 1823904003303673002
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_41: -58014901781194350
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_42: -5154576439081458627
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_43: 1410784435140487253
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_44: 1896203913688087640
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_45: -6741987446560898588
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_46: -1296680017373946121
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_47: 3857879063350160038
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_48: -2718827003799055391
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_49: -3729430325323024403
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_5: 8022234483960802720
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_50: 5972828391491906118
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_51: 333088423987137239
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_52: -7288151912893796358
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_53: 5720153585712560217
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_54: 5791589560080078246
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_55: 1199150378743053843
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_56: -6997054742604950433
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_57: -644264281823567072
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_58: -7440629382533942448
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_59: -927651090996246594
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_6: -5971242703778531597
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_60: -2952836964355407726
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_61: 2049225767075758948
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_62: 6314652747580962319
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_63: -3010305947071290361
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_64: 2345496019715684789
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_65: 6856737658149841725
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_66: 8662091799069692697
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_67: 7237016979231673031
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_68: 8274355386170976856
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_69: -4047007443431981378
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_7: -8132005722345238978
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_70: -732689493993242758
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_71: 887056458868421950
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_72: 5541845064766513446
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_73: 1946902801448817932
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_74: -3976599547742501878
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_75: -1360058709099014260
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_76: 7572565260961425710
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_8: 3421898422674042407
+      SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_9: 1834479915846473376
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
