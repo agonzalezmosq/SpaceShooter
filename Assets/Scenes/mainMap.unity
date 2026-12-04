@@ -332,6 +332,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameState
   enemiesPerLevel: 3
+  levelsToWin: 3
   enemiesKilled: 0
   enemiesKilledThisLevel: 0
   level: 1
@@ -896,6 +897,7 @@ GameObject:
   m_Component:
   - component: {fileID: 949979863}
   - component: {fileID: 949979862}
+  - component: {fileID: 949979864}
   m_Layer: 0
   m_Name: EnemyInstantiator
   m_TagString: Untagged
@@ -935,6 +937,21 @@ Transform:
   - {fileID: 284271261}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &949979864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 949979861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8933bc6ad90f54448e1e384fbec88bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockSpawner
+  RockPreFab: {fileID: 6441877268201485665, guid: 7a1a0e5142f7cda4793a8cae19c86943, type: 3}
+  topLeft: {fileID: 46266071}
+  bottomRight: {fileID: 284271261}
 --- !u!1 &1067425210
 GameObject:
   m_ObjectHideFlags: 0
