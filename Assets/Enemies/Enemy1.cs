@@ -16,7 +16,18 @@ public class Enemy : MonoBehaviour {
         transform.position = transform.position + Vector3.up * speed * Time.deltaTime;
     }
 
+    private bool isOutsideCamera(Vector3 position) {
+        Vector3 viewPosition = Camera.main.WorldToViewportPoint(position);
+        return viewPosition.x < 0 || viewPosition.x > 1 || viewPosition.y < 0 || viewPosition.y > 1;
+    }
+
     private void OnTriggerEnter2D(UnityEngine.Collider2D collision) {
-        Destroy(gameObject);
+
+        if (!isOutsideCamera(transform.position)) {
+            Destroy(collision.gameObject);
+            Destroy(gameObject);
+            GameState.Instance.enemyKilled();
+
+        }
     }
 }

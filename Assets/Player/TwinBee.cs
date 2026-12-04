@@ -7,6 +7,8 @@ public class TwinBee : MonoBehaviour {
     [SerializeField] GameObject ShotPreFab;
     [SerializeField] Transform shootPosition;
 
+    [Header("Characteristic")]
+    [SerializeField] float moveSpeed = 10f;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -44,14 +46,22 @@ public class TwinBee : MonoBehaviour {
 
     }
 
+    private bool isOutsideCamera(Vector3 position) {
+        Vector3 viewPosition = Camera.main.WorldToViewportPoint(position);
+        return viewPosition.x < 0 || viewPosition.x > 1 || viewPosition.y < 0 || viewPosition.y > 1;
+    }
+
+
     // Update is called once per frame
     void Update() {
         if (mustShoot) {
             mustShoot = false;
             Instantiate(ShotPreFab, shootPosition.position, Quaternion.identity);
         }
-        transform.position += (Vector3)rawMovement * 10f * Time.deltaTime;
-
+        Vector3 newPosition = transform.position + (Vector3)rawMovement * moveSpeed * Time.deltaTime;
+        if (!isOutsideCamera(newPosition)) {
+            transform.position = newPosition;
+        }
     }
 
     private void OnDisable() {
