@@ -15,8 +15,6 @@ public class UIManager : MonoBehaviour {
     // Update is called once per frame
     void Update() {
 
-        Debug.Log("ENEMIES KILLED THIS LEVLE" + GameState.Instance.enemiesKilledThisLevel);
-        Debug.Log("ENEMIES PER LEVLE" + GameState.Instance.enemiesPerLevel);
 
         progressBar.fillAmount = (float)GameState.Instance.enemiesKilledThisLevel / (float)GameState.Instance.enemiesPerLevel;
 

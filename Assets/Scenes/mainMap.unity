@@ -918,6 +918,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   Enemy1PreFab: {fileID: 3120959475317370037, guid: 366487b4e21fcd14c820b0e49c9af0db, type: 3}
+  EnemyLeftDiagonalPreFab: {fileID: 711107679125973920, guid: 7ae0c5a7c7a3bb4459ff895aeb80be94, type: 3}
+  EnemyRightDiagonalPreFab: {fileID: 711107679125973920, guid: 11ef523f816542c49976a3c3eb502b22, type: 3}
   topLeft: {fileID: 46266071}
   bottomRight: {fileID: 284271261}
   spawnRate: 4
