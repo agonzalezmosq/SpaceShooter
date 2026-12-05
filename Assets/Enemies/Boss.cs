@@ -1,19 +1,42 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class Boss : MonoBehaviour {
+    [Header("Shots")]
+    [SerializeField] GameObject shotLeftCannon;
+    [SerializeField] GameObject shotLeftCenterCannon;
+    [SerializeField] GameObject shotRightCenterCannon;
+    [SerializeField] GameObject shotRightCannon;
+    [SerializeField] AudioClip shotSound;
+
+    [Header("Cannon Position")]
+    [SerializeField] Transform LC;
+    [SerializeField] Transform CLC;
+    [SerializeField] Transform CRC;
+    [SerializeField] Transform RC;
+
+
+    [Header("Other")]
     [SerializeField] float bossSpeed = 0.5f;
     [SerializeField] AudioClip enemyExplosion;
     [SerializeField] GameObject explosion;
     private Boolean enemiesCleaned = false;
-
-    private Vector3 movementVector = new Vector3(1, 0, 0);
+    private Boolean isShooting = false;
+    private Vector3 movementVector;
     Vector3 targetPosition;
     System.Boolean movementDone = false;
+    [SerializeField] private float fireRate = 0.1f;
+
+    //Death sequence
+    private Boolean isDying = false;
+    private Boolean startedDying = false;
+    private float deathTimer = 4f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         targetPosition = transform.position + new Vector3(0, -5, 0);
-
+        movementVector = new Vector3(1, 0, 0);
     }
 
     // Update is called once per frame
@@ -31,9 +54,27 @@ public class Boss : MonoBehaviour {
         if (!GameState.Instance.bossHidden && !movementDone) {
             executeStartupMovement();
         }
-        if (!GameState.Instance.bossHidden && movementDone) {
+        if (!GameState.Instance.bossHidden && movementDone && !isDying) {
             executeMovement();
+            if (!isShooting) {
+                isShooting = true;
+                StartCoroutine(bossStartShooting());
+            }
         }
+        if (isDying && !startedDying) {
+            isShooting = false;
+            StopAllCoroutines();
+            StartCoroutine(deathSequence());
+        }
+    }
+
+    private IEnumerator deathSequence() {
+        startedDying = true;
+        yield return new WaitForSeconds(deathTimer);
+
+
+
+        GameState.Instance.enemyKilled();
     }
 
     private void executeStartupMovement() {
@@ -52,7 +93,41 @@ public class Boss : MonoBehaviour {
 
     }
 
+    private IEnumerator bossStartShooting() {
+        while (true) {
 
+            //Left Cannon
+            if (shotLeftCannon != null) {
+                AudioSource.PlayClipAtPoint(shotSound, transform.position);
+                Instantiate(shotLeftCannon, LC.transform.position, Quaternion.identity);
+            }
+
+
+
+            //Center Left Cannon
+            if (shotLeftCenterCannon != null) {
+                AudioSource.PlayClipAtPoint(shotSound, transform.position);
+                Instantiate(shotLeftCenterCannon, CLC.transform.position, Quaternion.identity);
+            }
+
+
+
+            //Center Right Cannon
+            if (shotRightCenterCannon != null) {
+                AudioSource.PlayClipAtPoint(shotSound, transform.position);
+                Instantiate(shotRightCenterCannon, CRC.transform.position, Quaternion.identity);
+            }
+
+
+            //Left Cannon
+            if (shotRightCannon != null) {
+                AudioSource.PlayClipAtPoint(shotSound, transform.position);
+                Instantiate(shotRightCannon, RC.transform.position, Quaternion.identity);
+            }
+            yield return new WaitForSeconds(fireRate);
+
+        }
+    }
     private void OnTriggerEnter2D(Collider2D collision) {
 
 
@@ -65,7 +140,8 @@ public class Boss : MonoBehaviour {
 
                 if (GameState.Instance.currentBossHPNumber < 1) {
                     GameState.Instance.bossKilled = true;
-                    GameState.Instance.enemyKilled();
+                    isDying = true;
+
                 }
 
             }
