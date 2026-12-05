@@ -6,9 +6,12 @@ public class TwinBee : MonoBehaviour {
     [Header("Shot")]
     [SerializeField] GameObject ShotPreFab;
     [SerializeField] Transform shootPosition;
+    [SerializeField] AudioClip shotSound;
+    [SerializeField] AudioClip PlayerDamage;
 
     [Header("Characteristic")]
     [SerializeField] float moveSpeed = 10f;
+    [SerializeField] GameObject explosion;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -56,6 +59,7 @@ public class TwinBee : MonoBehaviour {
     void Update() {
         if (mustShoot) {
             mustShoot = false;
+            AudioSource.PlayClipAtPoint(shotSound, transform.position);
             Instantiate(ShotPreFab, shootPosition.position, Quaternion.identity);
         }
         Vector3 newPosition = transform.position + (Vector3)rawMovement * moveSpeed * Time.deltaTime;
@@ -90,12 +94,22 @@ public class TwinBee : MonoBehaviour {
 
     private void OnTriggerEnter2D(Collider2D collision) {
         if (collision.CompareTag("EnemyBullet")) {
+            AudioSource.PlayClipAtPoint(PlayerDamage, transform.position);
             Destroy(collision.gameObject);
             GameState.Instance.loseLive();
         }
         if (collision.CompareTag("EnemyShip")) {
+            Instantiate(explosion, collision.transform.position, Quaternion.identity);
+            AudioSource.PlayClipAtPoint(PlayerDamage, transform.position);
             Destroy(collision.gameObject);
             GameState.Instance.enemyKilled();
+            GameState.Instance.loseLive();
+        }
+
+        if (collision.CompareTag("Rock")) {
+            Instantiate(explosion, collision.transform.position, Quaternion.identity);
+            AudioSource.PlayClipAtPoint(PlayerDamage, transform.position);
+            Destroy(collision.gameObject);
             GameState.Instance.loseLive();
         }
 

@@ -220,6 +220,9 @@ MonoBehaviour:
   speed: -2
   shotType: {fileID: 5017614724462961728, guid: 45f3261bd15fac748af79337f4646eb8, type: 3}
   fireRate: 1
+  shotSound: {fileID: 8300000, guid: ab99c16da2f73714fa0cc614f80640d4, type: 3}
+  enemyExplosion: {fileID: 8300000, guid: 54161789bb8d7534f8c1f0adc862672a, type: 3}
+  explosion: {fileID: 7067828112235895402, guid: d35e9ffcb02fb144d821b269ded5c660, type: 3}
 --- !u!50 &327475965454278068
 Rigidbody2D:
   serializedVersion: 5

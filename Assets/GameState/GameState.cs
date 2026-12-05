@@ -6,6 +6,7 @@ public class GameState : MonoBehaviour {
     [SerializeField] public int enemiesPerLevel = 10;
     [SerializeField] int levelsToWin = 3;
     [SerializeField] public int lives = 3;
+    [SerializeField] float audioPitch = 1;
 
     public int enemiesKilled = 0;
     public int enemiesKilledThisLevel = 0;
@@ -27,6 +28,15 @@ public class GameState : MonoBehaviour {
         ++enemiesKilledThisLevel;
         if (enemiesKilledThisLevel > 0 && enemiesKilledThisLevel % enemiesPerLevel == 0) {
             ++level;
+
+            AudioSource audio = System.Array.Find(
+            FindObjectsByType<AudioSource>(),
+            a => a.CompareTag("BGMusic")
+);
+            audio.pitch = audioPitch * (0.9f + (0.1f * level));
+
+
+
             if (level >= levelsToWin) {
                 SceneManager.LoadScene("gameWin");
             }
@@ -39,10 +49,13 @@ public class GameState : MonoBehaviour {
         enemiesKilled = 0;
         enemiesKilledThisLevel = 0;
         level = 1;
+        lives = 3;
     }
 
     public void loseLive() {
         lives--;
-
+        if (lives == 0) {
+            SceneManager.LoadScene("gameLost");
+        }
     }
 }

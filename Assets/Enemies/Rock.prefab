@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2213632615084026513}
   m_Layer: 0
   m_Name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_4
-  m_TagString: EnemyBullet
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -142,7 +142,7 @@ GameObject:
   - component: {fileID: 2701180869881189970}
   m_Layer: 0
   m_Name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_1 (1)
-  m_TagString: EnemyBullet
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -271,7 +271,7 @@ GameObject:
   - component: {fileID: 6228227671450650589}
   m_Layer: 0
   m_Name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_5
-  m_TagString: EnemyBullet
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -436,7 +436,7 @@ GameObject:
   - component: {fileID: 3818586004735838653}
   m_Layer: 0
   m_Name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_1
-  m_TagString: EnemyBullet
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -565,7 +565,7 @@ GameObject:
   - component: {fileID: 4641616998309566227}
   m_Layer: 0
   m_Name: SNES - Strike Gunner S.T.G. - Enemies - Enemy Deep Space Force (1)_3
-  m_TagString: EnemyBullet
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -694,7 +694,7 @@ GameObject:
   - component: {fileID: -1854404581672229369}
   m_Layer: 0
   m_Name: Rock
-  m_TagString: EnemyBullet
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

@@ -7,6 +7,8 @@ TagManager:
   - EnemyBullet
   - PlayerBullet
   - EnemyShip
+  - Rock
+  - BGMusic
   layers:
   - Default
   - TransparentFX

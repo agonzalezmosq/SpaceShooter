@@ -8,6 +8,9 @@ public class Enemy : MonoBehaviour {
     [SerializeField] private float speed = -10;
     [SerializeField] GameObject shotType;
     [SerializeField] private float fireRate = 0.1f;
+    [SerializeField] AudioClip shotSound;
+    [SerializeField] AudioClip enemyExplosion;
+    [SerializeField] GameObject explosion;
     Vector3 targetPosition;
 
     Boolean isShooting = false;
@@ -42,6 +45,8 @@ public class Enemy : MonoBehaviour {
 
         if (!isOutsideCamera(transform.position)) {
             if (collision.CompareTag("PlayerBullet")) {
+                AudioSource.PlayClipAtPoint(enemyExplosion, transform.position);
+                Instantiate(explosion, transform.position, Quaternion.identity);
                 Destroy(collision.gameObject);
                 Destroy(gameObject);
                 GameState.Instance.enemyKilled();
@@ -58,6 +63,7 @@ public class Enemy : MonoBehaviour {
         while (true) {
 
             if (shotType != null) {
+                AudioSource.PlayClipAtPoint(shotSound, transform.position);
                 Instantiate(shotType, transform.position, Quaternion.identity);
             }
             yield return new WaitForSeconds(fireRate);

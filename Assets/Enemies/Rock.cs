@@ -33,10 +33,6 @@ public class Rock : MonoBehaviour {
         return viewPosition.x < 0 || viewPosition.x > 1 || viewPosition.y < 0 || viewPosition.y > 1;
     }
 
-    private void OnTriggerEnter2D(UnityEngine.Collider2D collision) {
 
-
-
-    }
 }
 
