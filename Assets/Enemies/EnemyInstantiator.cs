@@ -20,8 +20,9 @@ public class EnemySpawner : MonoBehaviour {
     IEnumerator InstantiateCoroutine() {
 
         while (GameState.Instance.bossHidden) {
-            yield return new WaitForSeconds(spawnRate - GameState.Instance.level);
             spawnEnemy();
+            yield return new WaitForSeconds(spawnRate - GameState.Instance.level);
+
 
         }
     }
