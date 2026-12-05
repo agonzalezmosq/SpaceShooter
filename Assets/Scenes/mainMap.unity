@@ -871,7 +871,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c5edb512c2b532479f70e608ed7a621, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameState
-  enemiesPerLevel: 3
+  enemiesPerLevel: 10
   levelsToWin: 4
   lives: 3
   audioPitch: 1
