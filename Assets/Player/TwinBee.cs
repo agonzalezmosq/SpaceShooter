@@ -87,4 +87,17 @@ public class TwinBee : MonoBehaviour {
     private void OnShoot(InputAction.CallbackContext context) {
         mustShoot = true;
     }
+
+    private void OnTriggerEnter2D(Collider2D collision) {
+        if (collision.CompareTag("EnemyBullet")) {
+            Destroy(collision.gameObject);
+            GameState.Instance.loseLive();
+        }
+        if (collision.CompareTag("EnemyShip")) {
+            Destroy(collision.gameObject);
+            GameState.Instance.enemyKilled();
+            GameState.Instance.loseLive();
+        }
+
+    }
 }

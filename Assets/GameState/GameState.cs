@@ -5,6 +5,7 @@ public class GameState : MonoBehaviour {
 
     [SerializeField] public int enemiesPerLevel = 10;
     [SerializeField] int levelsToWin = 3;
+    [SerializeField] public int lives = 3;
 
     public int enemiesKilled = 0;
     public int enemiesKilledThisLevel = 0;
@@ -38,5 +39,10 @@ public class GameState : MonoBehaviour {
         enemiesKilled = 0;
         enemiesKilledThisLevel = 0;
         level = 1;
+    }
+
+    public void loseLive() {
+        lives--;
+
     }
 }
