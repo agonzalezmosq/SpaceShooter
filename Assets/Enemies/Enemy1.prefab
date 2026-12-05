@@ -218,7 +218,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   speed: -2
-  lifetime: 5
+  shotType: {fileID: 5017614724462961728, guid: 45f3261bd15fac748af79337f4646eb8, type: 3}
+  fireRate: 1
 --- !u!50 &327475965454278068
 Rigidbody2D:
   serializedVersion: 5

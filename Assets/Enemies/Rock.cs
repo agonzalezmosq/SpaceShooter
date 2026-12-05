@@ -4,8 +4,9 @@ public class Rock : MonoBehaviour {
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     [SerializeField] public float speed = -5;
-    [SerializeField] private float lifetime = 30;
+    [SerializeField] public float lifetime = 30;
     [SerializeField] private Transform visualsParent;
+    [SerializeField] public float rotationSpeed = 100f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
@@ -23,6 +24,7 @@ public class Rock : MonoBehaviour {
     // Update is called once per frame
     void Update() {
         transform.position = transform.position + Vector3.up * speed * Time.deltaTime;
+        transform.Rotate(0, 0, rotationSpeed * Time.deltaTime);
     }
 
     private bool isOutsideCamera(Vector3 position) {

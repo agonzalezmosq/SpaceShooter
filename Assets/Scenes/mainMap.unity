@@ -332,7 +332,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameState
   enemiesPerLevel: 3
-  levelsToWin: 3
+  levelsToWin: 4
   enemiesKilled: 0
   enemiesKilledThisLevel: 0
   level: 1
@@ -920,6 +920,7 @@ MonoBehaviour:
   Enemy1PreFab: {fileID: 3120959475317370037, guid: 366487b4e21fcd14c820b0e49c9af0db, type: 3}
   topLeft: {fileID: 46266071}
   bottomRight: {fileID: 284271261}
+  spawnRate: 4
 --- !u!4 &949979863
 Transform:
   m_ObjectHideFlags: 0

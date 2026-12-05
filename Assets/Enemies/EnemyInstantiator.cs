@@ -6,6 +6,8 @@ public class EnemySpawner : MonoBehaviour {
     [SerializeField] GameObject Enemy1PreFab;
     [SerializeField] Transform topLeft;
     [SerializeField] Transform bottomRight;
+    [SerializeField] float spawnRate = 4;
+
     void Start() {
         StartCoroutine(InstantiateCoroutine());
     }
@@ -14,17 +16,21 @@ public class EnemySpawner : MonoBehaviour {
     IEnumerator InstantiateCoroutine() {
 
         while (true) {
-            yield return new WaitForSeconds(3f);
+            yield return new WaitForSeconds(spawnRate - GameState.Instance.level);
+            spawnEnemy();
 
-            float randX = Random.Range(topLeft.position.x, bottomRight.position.x);
-            float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
-
-            Vector3 instantiationPosition = new Vector3(randX, randY, 0);
-            Instantiate(Enemy1PreFab, instantiationPosition, Quaternion.identity);
         }
     }
     // Update is called once per frame
     void Update() {
 
+    }
+
+    void spawnEnemy() {
+        float randX = Random.Range(topLeft.position.x, bottomRight.position.x);
+        float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
+
+        Vector3 instantiationPosition = new Vector3(randX, randY, 0);
+        Instantiate(Enemy1PreFab, instantiationPosition, Quaternion.identity);
     }
 }
