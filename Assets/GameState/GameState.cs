@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 public class GameState : MonoBehaviour {
@@ -7,10 +8,15 @@ public class GameState : MonoBehaviour {
     [SerializeField] int levelsToWin = 3;
     [SerializeField] public int lives = 3;
     [SerializeField] float audioPitch = 1;
+    [SerializeField] public int initialBossHPNumber = 30;
+    [SerializeField] public int currentBossHPNumber = 30;
 
     public int enemiesKilled = 0;
     public int enemiesKilledThisLevel = 0;
     public int level = 1;
+    public Boolean bossHidden = true;
+    public Boolean bossKilled = false;
+
 
     private void Awake() {
         if (Instance != null && Instance != this) {
@@ -38,9 +44,14 @@ public class GameState : MonoBehaviour {
 
 
             if (level >= levelsToWin) {
-                SceneManager.LoadScene("gameWin");
+                bossHidden = false;
+
+
             }
             enemiesKilledThisLevel = 0;
+        }
+        if (bossKilled) {
+            SceneManager.LoadScene("gameWin");
         }
     }
 

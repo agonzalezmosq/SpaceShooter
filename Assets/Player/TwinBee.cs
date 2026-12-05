@@ -112,6 +112,10 @@ public class TwinBee : MonoBehaviour {
             Destroy(collision.gameObject);
             GameState.Instance.loseLive();
         }
-
+        if (collision.CompareTag("Boss")) {
+            Instantiate(explosion, collision.transform.position, Quaternion.identity);
+            AudioSource.PlayClipAtPoint(PlayerDamage, transform.position);
+            GameState.Instance.loseLive();
+        }
     }
 }

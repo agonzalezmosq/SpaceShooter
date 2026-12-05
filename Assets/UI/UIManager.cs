@@ -3,9 +3,13 @@ using UnityEngine;
 using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour {
-    [SerializeField] Image progressBar;
+    [SerializeField] Image levelProgressBar;
     [SerializeField] TextMeshProUGUI levelNumber;
     [SerializeField] TextMeshProUGUI livesNumber;
+    [SerializeField] GameObject ProgressBar;
+    [SerializeField] GameObject Level;
+    [SerializeField] GameObject BossHP;
+    [SerializeField] Image BossHPBar;
 
     [Header("Lives Sprites")]
     [SerializeField] Image live1;
@@ -23,10 +27,22 @@ public class UIManager : MonoBehaviour {
     // Update is called once per frame
     void Update() {
 
+        if (GameState.Instance.bossHidden) {
+            BossHP.SetActive(false);
 
-        progressBar.fillAmount = (float)GameState.Instance.enemiesKilledThisLevel / (float)GameState.Instance.enemiesPerLevel;
+            levelProgressBar.fillAmount = (float)GameState.Instance.enemiesKilledThisLevel / (float)GameState.Instance.enemiesPerLevel;
 
-        levelNumber.text = GameState.Instance.level.ToString();
+            levelNumber.text = GameState.Instance.level.ToString();
+        }
+        else {
+            BossHP.SetActive(true);
+            ProgressBar.SetActive(false);
+            Level.SetActive(false);
+            BossHPBar.fillAmount = (float)GameState.Instance.currentBossHPNumber / (float)GameState.Instance.initialBossHPNumber;
+
+        }
+
+
         livesNumber.text = GameState.Instance.lives.ToString();
 
         switch (GameState.Instance.lives) {
