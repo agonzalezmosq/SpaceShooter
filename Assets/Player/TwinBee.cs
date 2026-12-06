@@ -12,11 +12,14 @@ public class TwinBee : MonoBehaviour {
     [Header("Characteristic")]
     [SerializeField] float moveSpeed = 10f;
     [SerializeField] GameObject explosion;
+    [SerializeField] GameObject pauseTexts;
+
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shoot;
     [SerializeField] InputActionReference bomb;
+    [SerializeField] InputActionReference pause;
 
     private Boolean mustShoot = false;
 
@@ -30,6 +33,7 @@ public class TwinBee : MonoBehaviour {
         move.action.Enable();
         shoot.action.Enable();
         bomb.action.Enable();
+        pause.action.Enable();
 
         move.action.performed += OnMove;
         move.action.started += OnMove;
@@ -37,6 +41,7 @@ public class TwinBee : MonoBehaviour {
 
 
         shoot.action.started += OnShoot;
+        pause.action.started += OnPause;
 
 
 
@@ -72,6 +77,7 @@ public class TwinBee : MonoBehaviour {
         move.action.Disable();
         shoot.action.Disable();
         bomb.action.Disable();
+        pause.action.Disable();
 
         move.action.performed -= OnMove;
         move.action.started -= OnMove;
@@ -79,6 +85,7 @@ public class TwinBee : MonoBehaviour {
 
 
         shoot.action.started -= OnShoot;
+        pause.action.started -= OnPause;
 
 
     }
@@ -91,6 +98,34 @@ public class TwinBee : MonoBehaviour {
     private void OnShoot(InputAction.CallbackContext context) {
         mustShoot = true;
     }
+
+    private void OnPause(InputAction.CallbackContext context) {
+        if (Time.timeScale > 0) {
+            Time.timeScale = 0;
+            //pause audio
+            AudioSource audio = System.Array.Find(
+         FindObjectsByType<AudioSource>(),
+         a => a.CompareTag("BGMusic"));
+            audio.Pause();
+            //showUI
+            pauseTexts.SetActive(true);
+        }
+        else {
+            //resumeaudio
+            AudioSource audio = System.Array.Find(
+       FindObjectsByType<AudioSource>(),
+       a => a.CompareTag("BGMusic"));
+            audio.UnPause();
+
+            //showUI
+            pauseTexts.SetActive(false);
+            Time.timeScale = 1;
+
+
+        }
+    }
+
+
 
     private void OnTriggerEnter2D(Collider2D collision) {
         if (collision.CompareTag("EnemyBullet")) {

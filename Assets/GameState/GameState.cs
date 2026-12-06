@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 public class GameState : MonoBehaviour {
@@ -10,6 +11,10 @@ public class GameState : MonoBehaviour {
     [SerializeField] float audioPitch = 1;
     [SerializeField] public int initialBossHPNumber = 30;
     [SerializeField] public int currentBossHPNumber = 30;
+
+
+    [SerializeField] AudioClip defeatSound;
+
 
 
     public int enemiesKilled = 0;
@@ -38,8 +43,7 @@ public class GameState : MonoBehaviour {
 
             AudioSource audio = System.Array.Find(
             FindObjectsByType<AudioSource>(),
-            a => a.CompareTag("BGMusic")
-);
+            a => a.CompareTag("BGMusic"));
             audio.pitch = audioPitch * (0.9f + (0.1f * level));
 
 
@@ -66,6 +70,7 @@ public class GameState : MonoBehaviour {
         lives = 3;
         currentBossHPNumber = initialBossHPNumber;
         audioPitch = 1;
+        Time.timeScale = 1f;
 
 
     }
@@ -73,7 +78,27 @@ public class GameState : MonoBehaviour {
     public void loseLive() {
         lives--;
         if (lives == 0) {
-            SceneManager.LoadScene("gameLost");
+            StartCoroutine(playerDeathSequence());
         }
     }
+
+
+
+    private IEnumerator playerDeathSequence() {
+
+        AudioSource audio = System.Array.Find(
+          FindObjectsByType<AudioSource>(),
+          a => a.CompareTag("BGMusic"));
+        audio.Stop();
+
+
+
+
+        Time.timeScale = 0f;
+        AudioSource.PlayClipAtPoint(defeatSound, transform.position);
+        yield return new WaitForSecondsRealtime(2f);
+        SceneManager.LoadScene("gameLost");
+
+    }
+
 }

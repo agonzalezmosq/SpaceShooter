@@ -39,6 +39,7 @@ public class Boss : MonoBehaviour {
     Vector3 upMov = new Vector3(0, 1, 0);
     BoxCollider2D bossBoxCollider;
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         targetPosition = transform.position + new Vector3(0, -5, 0);
@@ -177,6 +178,16 @@ public class Boss : MonoBehaviour {
 
                 if (GameState.Instance.currentBossHPNumber < 1) {
                     GameState.Instance.bossKilled = true;
+
+                    // que rocas y balas no nos maten
+                    GameObject[] bullets = GameObject.FindGameObjectsWithTag("EnemyBullet");
+
+                    foreach (GameObject bullet in bullets) {
+                        bullet.GetComponent<CircleCollider2D>().enabled = false;
+                    }
+
+
+
                     isDying = true;
                     deathPosition = transform.position;
 
