@@ -11,6 +11,7 @@ public class GameState : MonoBehaviour {
     [SerializeField] public int initialBossHPNumber = 30;
     [SerializeField] public int currentBossHPNumber = 30;
 
+
     public int enemiesKilled = 0;
     public int enemiesKilledThisLevel = 0;
     public int level = 1;
@@ -59,8 +60,14 @@ public class GameState : MonoBehaviour {
 
         enemiesKilled = 0;
         enemiesKilledThisLevel = 0;
+        bossHidden = true;
+        bossKilled = false;
         level = 1;
         lives = 3;
+        currentBossHPNumber = initialBossHPNumber;
+        audioPitch = 1;
+
+
     }
 
     public void loseLive() {

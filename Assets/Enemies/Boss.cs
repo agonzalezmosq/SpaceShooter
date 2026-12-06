@@ -21,6 +21,8 @@ public class Boss : MonoBehaviour {
     [SerializeField] float bossSpeed = 0.5f;
     [SerializeField] AudioClip enemyExplosion;
     [SerializeField] GameObject explosion;
+    [SerializeField] AudioClip winSound;
+    [SerializeField] AudioSource BGMusic;
     private Boolean enemiesCleaned = false;
     private Boolean isShooting = false;
     private Vector3 movementVector;
@@ -32,11 +34,16 @@ public class Boss : MonoBehaviour {
     private Boolean isDying = false;
     private Boolean startedDying = false;
     private float deathTimer = 4f;
+    private Vector3 deathPosition;
+    Vector3 deathMovement = new Vector3(1, 0, 0);
+    Vector3 upMov = new Vector3(0, 1, 0);
+    BoxCollider2D bossBoxCollider;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         targetPosition = transform.position + new Vector3(0, -5, 0);
         movementVector = new Vector3(1, 0, 0);
+        bossBoxCollider = GetComponent<BoxCollider2D>();
     }
 
     // Update is called once per frame
@@ -61,19 +68,49 @@ public class Boss : MonoBehaviour {
                 StartCoroutine(bossStartShooting());
             }
         }
+
+
+
         if (isDying && !startedDying) {
             isShooting = false;
             StopAllCoroutines();
+            BGMusic.Stop();
+            AudioSource.PlayClipAtPoint(winSound, transform.position);
             StartCoroutine(deathSequence());
+            StartCoroutine(deathExplosions());
+
+        }
+
+        if (isDying && startedDying) {
+
+            transform.position = transform.position + deathMovement * 10f * Time.deltaTime;
+            transform.position = transform.position + upMov * 5f * Time.deltaTime;
+            if (Math.Abs(transform.position.x - deathPosition.x) > 0.5f) {
+                deathMovement = deathMovement * -1;
+            }
+
+            if (Math.Abs(transform.position.y - deathPosition.y) > 0.5f) {
+                upMov = upMov * -1;
+            }
         }
     }
 
+    private IEnumerator deathExplosions() {
+
+        while (true) {
+            float ExplosionXCoord = UnityEngine.Random.Range(bossBoxCollider.bounds.min.x, bossBoxCollider.bounds.max.x);
+            float ExplosionYCoord = UnityEngine.Random.Range(bossBoxCollider.bounds.min.y, bossBoxCollider.bounds.max.y);
+            AudioSource.PlayClipAtPoint(enemyExplosion, new Vector3(ExplosionXCoord, ExplosionYCoord, 0));
+            Instantiate(explosion, new Vector3(ExplosionXCoord, ExplosionYCoord, 0), Quaternion.identity);
+            yield return new WaitForSeconds(0.3f);
+        }
+    }
+
+
     private IEnumerator deathSequence() {
         startedDying = true;
+        //cambiar musica
         yield return new WaitForSeconds(deathTimer);
-
-
-
         GameState.Instance.enemyKilled();
     }
 
@@ -141,6 +178,7 @@ public class Boss : MonoBehaviour {
                 if (GameState.Instance.currentBossHPNumber < 1) {
                     GameState.Instance.bossKilled = true;
                     isDying = true;
+                    deathPosition = transform.position;
 
                 }
 

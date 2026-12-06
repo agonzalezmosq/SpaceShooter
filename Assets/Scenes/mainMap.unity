@@ -1136,7 +1136,7 @@ MonoBehaviour:
   lives: 3
   audioPitch: 1
   initialBossHPNumber: 30
-  currentBossHPNumber: 30
+  currentBossHPNumber: 10
   enemiesKilled: 0
   enemiesKilledThisLevel: 0
   level: 1
@@ -1712,6 +1712,8 @@ MonoBehaviour:
   bossSpeed: 3
   enemyExplosion: {fileID: 8300000, guid: 54161789bb8d7534f8c1f0adc862672a, type: 3}
   explosion: {fileID: 7067828112235895402, guid: d35e9ffcb02fb144d821b269ded5c660, type: 3}
+  winSound: {fileID: 8300000, guid: 039a0d812b3916040accfa3d888c6da9, type: 3}
+  BGMusic: {fileID: 121691172}
   fireRate: 1
 --- !u!61 &653785763
 BoxCollider2D:
